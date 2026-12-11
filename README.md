@@ -1,3 +1,5 @@
+<img src="icon.svg" width="64" alt="" />
+
 # wiz-udp-controller
 
 Find and control WiZ smart bulbs on your local network, straight over UDP. No cloud, no account, no app.
